@@ -1,0 +1,26 @@
+{
+  "rust-mingw": {
+    "url": "https://static.rust-lang.org/dist/2026-05-28/rust-mingw-1.96.0-x86_64-pc-windows-gnu.tar.xz",
+    "sha256": "092d13da42e200ce37b5caa2443fc43e991eac64fb5e2e178fb220cff799a995"
+  },
+  "cargo": {
+    "url": "https://static.rust-lang.org/dist/2026-05-28/cargo-1.96.0-x86_64-pc-windows-gnu.tar.xz",
+    "sha256": "06b3a0e42f80b420668a9b4e9e10cee1ad8d7fb75d1db8b85f7fb8358b465a4b"
+  },
+  "rustc": {
+    "url": "https://static.rust-lang.org/dist/2026-05-28/rustc-1.96.0-x86_64-pc-windows-gnu.tar.xz",
+    "sha256": "6472d5d19eebeaed5d611a073192bd8e2c378aa0fc4cd3fe514510b0aadeaff2"
+  },
+  "rust-std": {
+    "url": "https://static.rust-lang.org/dist/2026-05-28/rust-std-1.96.0-x86_64-pc-windows-gnu.tar.xz",
+    "sha256": "4502f0fdac8151b874723acb771cc5dca9a33df9f12a40081947909058bb46dc"
+  },
+  "rustfmt-preview": {
+    "url": "https://static.rust-lang.org/dist/2026-05-28/rustfmt-1.96.0-x86_64-pc-windows-gnu.tar.xz",
+    "sha256": "4f519f2a349d6079cca63f45f74107c59274978a8578aaa4296b9a1b14015d2c"
+  },
+  "clippy-preview": {
+    "url": "https://static.rust-lang.org/dist/2026-05-28/clippy-1.96.0-x86_64-pc-windows-gnu.tar.xz",
+    "sha256": "43983dfbc989a29997747847d968e790c28fbaff57e160e4d004ee8a8d61992d"
+  }
+}

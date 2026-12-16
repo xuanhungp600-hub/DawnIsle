@@ -1,0 +1,7 @@
+# Preserve exact checksum bytes, including upstream license line endings.
+* -text
+*.zip binary
+*.png binary
+*.rs diff=rust
+*.py diff=python
+*.md diff=markdown
